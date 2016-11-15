@@ -1,0 +1,3 @@
+Welcome to the CS3528_Project wiki!
+
+Perhaps we should use a wiki? Or a roadmap? Hmmm...
